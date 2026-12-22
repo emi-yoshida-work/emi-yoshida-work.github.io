@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <title>サロゲートペアのテスト</title>
+  <script src="https://sandbox-d.ea-shutto-translation.net/trans.js?id=88531"></script>
+</head>
+<body>
+  <h1>サロゲートペアのテスト</h1>
+
+  <h2>孤立した高位サロゲート</h2>
+  <p id="lone-high"></p>
+
+  <h2>孤立した低位サロゲート</h2>
+  <p id="lone-low"></p>
+
+  <h2>正常な絵文字</h2>
+  <p id="valid-emoji"></p>
+
+  <h2>正常な絵文字と孤立サロゲートの混在</h2>
+  <p id="mixed"></p>
+
+  <h2>除去後に重複する文章</h2>
+  <p id="duplicate-broken"></p>
+  <p id="duplicate-clean">重複テスト</p>
+
+  <script>
+    document.getElementById('lone-high').textContent = '高位の前' + '\uD83D' + '高位の後';
+    document.getElementById('lone-low').textContent = '低位の前' + '\uDC40' + '低位の後';
+    document.getElementById('valid-emoji').textContent = '正常な絵文字 👀 を含む文章';
+    document.getElementById('mixed').textContent = '混在 👀 の前後' + '\uD83D' + 'テスト';
+    document.getElementById('duplicate-broken').textContent = '重複テスト' + '\uD83D';
+  </script>
+  <script src="https://yoshida-ea-shutto-translation.s3.amazonaws.com/trans.js?id=1"></script>
+</body>
+</html>
